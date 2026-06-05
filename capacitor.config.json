@@ -1,0 +1,18 @@
+{
+  "appId": "com.construction.sitereporting",
+  "appName": "Construction Site Reporter",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true,
+    "allowNavigation": ["*"]
+  },
+  "plugins": {
+    "Camera": {
+      "permissionType": "photos"
+    },
+    "Geolocation": {
+      "requestPermissionsOnFirstCall": true
+    }
+  }
+}

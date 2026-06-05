@@ -1,0 +1,328 @@
+/*
+ * Construction Site Reporting App
+ * Global Styles
+ */
+
+// Import Ionic styles
+@import "@ionic/angular/css/core.css";
+@import "@ionic/angular/css/normalize.css";
+@import "@ionic/angular/css/structure.css";
+@import "@ionic/angular/css/typography.css";
+@import "@ionic/angular/css/display.css";
+@import "@ionic/angular/css/padding.css";
+@import "@ionic/angular/css/float-elements.css";
+@import "@ionic/angular/css/text-alignment.css";
+@import "@ionic/angular/css/text-transformation.css";
+@import "@ionic/angular/css/flex-utils.css";
+
+// Custom Global Styles
+
+// Page header
+.page-header {
+  --background: #000000;
+  --color: white;
+  
+  ion-title {
+    font-weight: 600;
+    font-size: 1.1rem;
+  }
+}
+
+// Cards
+ion-card {
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  margin: 12px;
+  
+  ion-card-header {
+    padding-bottom: 8px;
+  }
+  
+  ion-card-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+  }
+  
+  ion-card-subtitle {
+    font-size: 0.85rem;
+    color: var(--ion-color-medium);
+  }
+}
+
+// Status badges
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px;
+  border-radius: 16px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  
+  &.active {
+    background: rgba(45, 211, 111, 0.15);
+    color: var(--ion-color-success);
+  }
+  
+  &.on_hold {
+    background: rgba(255, 196, 9, 0.15);
+    color: var(--ion-color-warning-shade);
+  }
+  
+  &.completed {
+    background: rgba(92, 107, 192, 0.15);
+    color: var(--ion-color-tertiary);
+  }
+  
+  &.checked_in {
+    background: rgba(45, 211, 111, 0.15);
+    color: var(--ion-color-success);
+  }
+  
+  &.checked_out {
+    background: rgba(146, 148, 156, 0.15);
+    color: var(--ion-color-medium);
+  }
+  
+  &.not_checked_in {
+    background: rgba(235, 68, 90, 0.15);
+    color: var(--ion-color-danger);
+  }
+}
+
+// Large action buttons
+.action-button {
+  --border-radius: 12px;
+  --padding-top: 16px;
+  --padding-bottom: 16px;
+  font-weight: 600;
+  font-size: 1rem;
+  margin: 8px;
+  
+  &.check-in {
+     --background: linear-gradient(135deg, #f5a623 0%, #e85d04 100%);
+      --background-activated: linear-gradient(135deg, #d8921f 0%, #d14c03 100%);
+      --background-focused: linear-gradient(135deg, #f6af39 0%, #f56b1c 100%);
+      --border-radius: 12px;
+      --padding-top: 16px;
+      --padding-bottom: 16px;
+      --color: #ffffff;
+      font-weight: 600;
+      font-size: 1rem;
+      margin-top: 8px;
+      --box-shadow: 0 4px 20px rgba(245, 166, 35, 0.4);
+      --transition: all 0.3s ease;
+
+      &:hover {
+        --box-shadow: 0 6px 28px rgba(245, 166, 35, 0.5);
+        transform: translateY(-2px);
+      }
+
+      ion-icon {
+        margin-right: 8px;
+      }
+    // --background: ;
+    // --color: white;
+  }
+  
+  &.check-out {
+    --background: var(--ion-color-danger);
+    --color: white;
+  }
+}
+
+// Stats cards
+.stats-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 16px;
+  background: var(--ion-card-background);
+  border-radius: 12px;
+  
+  .stat-value {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: var(--ion-color-primary);
+    line-height: 1;
+  }
+  
+  .stat-label {
+    font-size: 0.65rem;
+    color: var(--ion-color-medium);
+    margin-top: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+}
+
+// Grid layouts
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  padding: 12px;
+}
+
+.two-col-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  padding: 12px;
+}
+
+// Worker list items
+.worker-item {
+  --padding-start: 16px;
+  --padding-end: 16px;
+  --inner-padding-end: 0;
+  
+  .worker-avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    margin-right: 12px;
+    object-fit: cover;
+    background: var(--ion-color-light);
+  }
+  
+  .worker-info {
+    flex: 1;
+    
+    h2 {
+      font-size: 1rem;
+      font-weight: 600;
+      margin: 0 0 4px 0;
+    }
+    
+    p {
+      font-size: 0.85rem;
+      color: var(--ion-color-medium);
+      margin: 0;
+    }
+  }
+}
+
+// Photo gallery
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 4px;
+  padding: 4px;
+  
+  .photo-item {
+    aspect-ratio: 1;
+    border-radius: 4px;
+    overflow: hidden;
+    
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+}
+
+// Empty state
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 24px;
+  text-align: center;
+  
+  ion-icon {
+    font-size: 64px;
+    color: var(--ion-color-medium);
+    margin-bottom: 16px;
+  }
+  
+  h3 {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin: 0 0 8px 0;
+  }
+  
+  p {
+    font-size: 0.9rem;
+    color: var(--ion-color-medium);
+    margin: 0;
+  }
+}
+
+// Form styles
+ion-item {
+  --padding-start: 16px;
+  --inner-padding-end: 16px;
+  
+  &.item-has-focus {
+    --border-color: var(--ion-color-primary);
+  }
+}
+
+ion-label {
+  &.form-label {
+    font-weight: 500;
+    margin-bottom: 4px;
+  }
+}
+
+// Loading skeleton
+.skeleton-item {
+  --background: var(--ion-color-light);
+  --background-rgb: 244, 245, 248;
+}
+
+// Pull to refresh
+ion-refresher {
+  ion-refresher-content {
+    --color: var(--ion-color-primary);
+  }
+}
+
+// Fab buttons
+ion-fab-button {
+  --background: #b97300;
+  --color: white;
+  --box-shadow: 0 4px 16px rgba(30, 58, 95, 0.3);
+}
+
+// Role badge
+.role-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  
+  &.admin {
+    background: rgba(235, 68, 90, 0.15);
+    color: var(--ion-color-danger);
+  }
+  
+  &.manager {
+    background: rgba(92, 107, 192, 0.15);
+    color: var(--ion-color-tertiary);
+  }
+  
+  &.worker {
+    background: rgb(24 24 24 / 15%);
+    color: #92949c;
+  }
+}
+
+// Checked by badge
+.checked-by-badge {
+  font-size: 0.7rem;
+  color: var(--ion-color-medium);
+  font-style: italic;
+  
+  ion-icon {
+    font-size: 0.8rem;
+    vertical-align: middle;
+    margin-right: 2px;
+  }
+}
